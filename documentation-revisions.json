@@ -1,0 +1,14 @@
+{
+  "PROTOCOL.md": {
+    "path": "PROTOCOL.md",
+    "sealed_sha256": "5961a744d9ce84b90753a73d198cfd461239ba718bb0a8c24b54a0b299210dac",
+    "current_sha256": "182a40d03e3c1fab750ec1ba2ee67ab0cb0b18445e7fd8ba8869521d80a9dd90",
+    "reason": "Editorial changes to attribution wording and review terminology after the experiment. Experimental settings and decision rules are unchanged."
+  },
+  "DEV-REVIEW.md": {
+    "path": "DEV-REVIEW.md",
+    "sealed_sha256": "af7ce1e09b9bedd22548fdee76987dd754d3d6af3db06221bc96e390b7f71c4e",
+    "current_sha256": "79a5ad49f8deededd3397607a08edc466cdb4d9fc07effd4981307fd6e445a63",
+    "reason": "Editorial change to review terminology. Review procedure is unchanged."
+  }
+}

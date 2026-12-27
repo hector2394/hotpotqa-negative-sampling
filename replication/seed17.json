@@ -1,0 +1,71 @@
+{
+  "compared": {
+    "split_manifest": {
+      "match": true,
+      "actual": "f1b076fa411d124d927d08ac8bd30359f5f4d33c759cd75d7f9f99ec49ddb1fe",
+      "expected": "f1b076fa411d124d927d08ac8bd30359f5f4d33c759cd75d7f9f99ec49ddb1fe"
+    },
+    "training_identity": {
+      "match": true,
+      "actual": "2dc987953d874debcc7b27522f4cede0101687879945fc1855675ea85f06ac8b",
+      "expected": "2dc987953d874debcc7b27522f4cede0101687879945fc1855675ea85f06ac8b"
+    },
+    "frozen_logits": {
+      "match": true,
+      "actual": "5b85b864dd7c2e65179812467f3fd63d7442289173b71b50fa5c2b3c863599b2",
+      "expected": "5b85b864dd7c2e65179812467f3fd63d7442289173b71b50fa5c2b3c863599b2"
+    },
+    "selections": {
+      "match": true,
+      "actual": "7213244d06481bb4fb28532be6ac61b809f86caf2907336d0fde935b03ced9b6",
+      "expected": "7213244d06481bb4fb28532be6ac61b809f86caf2907336d0fde935b03ced9b6"
+    },
+    "uniform-17_weights": {
+      "match": true,
+      "actual": "c65436d6458224c59c9dfe15da251d487feed2d7fb3a1a12b8845113a5e35b92",
+      "expected": "c65436d6458224c59c9dfe15da251d487feed2d7fb3a1a12b8845113a5e35b92"
+    },
+    "uniform-17_development_scores": {
+      "match": true,
+      "actual": "95ebca2be8f1b6de29f74ddad50e4e943c7ba7dccb4822d90812307585bc1060",
+      "expected": "95ebca2be8f1b6de29f74ddad50e4e943c7ba7dccb4822d90812307585bc1060"
+    },
+    "uniform-17_order_sha256": {
+      "match": true,
+      "actual": "a9815569552fd72af6489357e41333bc0060b9a94920dded56d9c0dcc49537af",
+      "expected": "a9815569552fd72af6489357e41333bc0060b9a94920dded56d9c0dcc49537af"
+    },
+    "uniform-17_end_rng_sha256": {
+      "match": true,
+      "actual": "4de7c74f620cfb1d1f506844607de1d3769d2b769a7cc666f2991c3399b31c74",
+      "expected": "4de7c74f620cfb1d1f506844607de1d3769d2b769a7cc666f2991c3399b31c74"
+    },
+    "hard-17_weights": {
+      "match": true,
+      "actual": "03dd09464b4263606e4592d67506d786f8dc2ab2b59ab837bc15b7c50c9f4cd2",
+      "expected": "03dd09464b4263606e4592d67506d786f8dc2ab2b59ab837bc15b7c50c9f4cd2"
+    },
+    "hard-17_development_scores": {
+      "match": true,
+      "actual": "e527d3499951ed85e537abaeba64225ec21f6c316eb2777027350415e3b9d6f5",
+      "expected": "e527d3499951ed85e537abaeba64225ec21f6c316eb2777027350415e3b9d6f5"
+    },
+    "hard-17_order_sha256": {
+      "match": true,
+      "actual": "a9815569552fd72af6489357e41333bc0060b9a94920dded56d9c0dcc49537af",
+      "expected": "a9815569552fd72af6489357e41333bc0060b9a94920dded56d9c0dcc49537af"
+    },
+    "hard-17_end_rng_sha256": {
+      "match": true,
+      "actual": "4de7c74f620cfb1d1f506844607de1d3769d2b769a7cc666f2991c3399b31c74",
+      "expected": "4de7c74f620cfb1d1f506844607de1d3769d2b769a7cc666f2991c3399b31c74"
+    }
+  },
+  "completed": [
+    "uniform-17",
+    "hard-17"
+  ],
+  "seed": 17,
+  "training_only": true,
+  "all_match": true
+}

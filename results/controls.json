@@ -1,0 +1,29 @@
+{
+  "bm25": "fdbe79880b51724e0760e10d1e82af1e88b0e5d7a03ac7e9156b8ca0df0fc4e2",
+  "mismatches": {
+    "all-17": {
+      "full_order": 0,
+      "top_five": 0
+    },
+    "bm25": {
+      "full_order": 0,
+      "top_five": 0
+    },
+    "frozen": {
+      "full_order": 0,
+      "top_five": 0
+    },
+    "hard-17": {
+      "full_order": 0,
+      "top_five": 0
+    },
+    "uniform-17": {
+      "full_order": 0,
+      "top_five": 0
+    }
+  },
+  "rotations": "1b1878f66c8c457ec916e3659729b394fa9bec6bd8a11263953e63ed0ca5c31f",
+  "source": "3f100daa843a4dc825fea30c16f510e04cc54c193d9897823387386e974ce1e4",
+  "timings": "1a8c821528f8d06adde62f55c7c1ed25b3e9674f940f46f2d64075f72807b636",
+  "training": "9d042885d627ddbf788182885e34475dcdbeba9cb396092e71816219c8788f5b"
+}

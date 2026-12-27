@@ -1,0 +1,128 @@
+{
+  "by_losing_arm": {
+    "hard": {
+      "covered": 0,
+      "missing": 7,
+      "uncertain": 1
+    },
+    "uniform": {
+      "covered": 3,
+      "missing": 4,
+      "uncertain": 1
+    }
+  },
+  "details": [
+    {
+      "id": "5ae7fb735542993210983ff8",
+      "judgment": "covered",
+      "lost": "uniform",
+      "reason": "The retained movie entry names the co-star and release year together. Her separate biography adds no required fact.",
+      "tag": "D01"
+    },
+    {
+      "id": "5a87a3bd5542996e4f308898",
+      "judgment": "missing",
+      "lost": "uniform",
+      "reason": "The bout report identifies the Irish winner but the returned passages omit his date of birth.",
+      "tag": "D02"
+    },
+    {
+      "id": "5a7bd5b1554299294a54ab28",
+      "judgment": "missing",
+      "lost": "hard",
+      "reason": "The musician entry lists their bands without identifying this one as ethereal. The genre entry alone cannot make that link.",
+      "tag": "D03"
+    },
+    {
+      "id": "5adec3d95542992fa25da837",
+      "judgment": "covered",
+      "lost": "uniform",
+      "reason": "The tomb entry explicitly supplies the estate and its city and state.",
+      "tag": "D04"
+    },
+    {
+      "id": "5a851f665542997175ce1f92",
+      "judgment": "missing",
+      "lost": "hard",
+      "reason": "The film cast names the dancer without identifying her style.",
+      "tag": "D05"
+    },
+    {
+      "id": "5a8ac60b55429970aeb7030e",
+      "judgment": "missing",
+      "lost": "hard",
+      "reason": "The biography identifies the film but the director appears only in the omitted film entry.",
+      "tag": "D06"
+    },
+    {
+      "id": "5adfbecd55429942ec259b35",
+      "judgment": "missing",
+      "lost": "uniform",
+      "reason": "Several drummers have biographical details. None of the returned entries ties a drummer to the named track.",
+      "tag": "D07"
+    },
+    {
+      "id": "5ae779f55542997b22f6a790",
+      "judgment": "missing",
+      "lost": "hard",
+      "reason": "The composer fits the country and era but the list does not connect him to the film.",
+      "tag": "D08"
+    },
+    {
+      "id": "5aba415a55429939ce03dc72",
+      "judgment": "uncertain",
+      "lost": "hard",
+      "reason": "The list ties the discovery to Lowell Observatory but the question's wording about its founder is ambiguous and that relationship is unresolved.",
+      "tag": "D09"
+    },
+    {
+      "id": "5ae233165542992decbdcc4c",
+      "judgment": "covered",
+      "lost": "uniform",
+      "reason": "The canyon entry directly places it off Cabo San Lucas. The city entry adds geographic detail without changing that relationship.",
+      "tag": "D10"
+    },
+    {
+      "id": "5ade3c745542997c77adedb9",
+      "judgment": "missing",
+      "lost": "hard",
+      "reason": "The actor entry gives a title but none of the candidates describes the plantation setting and the lesson from the stories.",
+      "tag": "D11"
+    },
+    {
+      "id": "5ae31c0855429928c42395ff",
+      "judgment": "missing",
+      "lost": "uniform",
+      "reason": "Multiple films fit the year and genre and none of the passages connects the nickname to the actor.",
+      "tag": "D12"
+    },
+    {
+      "id": "5ab430c5554299753aec5a60",
+      "judgment": "missing",
+      "lost": "hard",
+      "reason": "The producer's filmography contains multiple years but no passage links the three named actors to the right film.",
+      "tag": "D13"
+    },
+    {
+      "id": "5ab2b3cc554299545a2cfa0c",
+      "judgment": "missing",
+      "lost": "uniform",
+      "reason": "The fruit entry establishes the family but the list omits the association with the town.",
+      "tag": "D14"
+    },
+    {
+      "id": "5ab7ecea55429928e1fe3938",
+      "judgment": "missing",
+      "lost": "hard",
+      "reason": "The list supplies neither the actress and role relationship nor the requested distributor.",
+      "tag": "D15"
+    },
+    {
+      "id": "5ab901ab55429934fafe6e41",
+      "judgment": "uncertain",
+      "lost": "uniform",
+      "reason": "The suite entry names its composer but the list does not confirm his nationality and work as an arranger.",
+      "tag": "D16"
+    }
+  ]
+}

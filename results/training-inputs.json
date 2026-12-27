@@ -1,0 +1,28 @@
+{
+  "environment": {
+    "cuda": "12.8",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "model_revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.13",
+    "threads": 4,
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.6"
+  },
+  "sources": {
+    "PROTOCOL.md": "5961a744d9ce84b90753a73d198cfd461239ba718bb0a8c24b54a0b299210dac",
+    "corpus.py": "39100629a484445b37eccdc98bd8cdd63b315c81ec70031af163601f574d8c6e",
+    "data.py": "dc0750167ac2f134f095e4c9449f8de5e5a136c43be5e92d47e06d48db6e63d6",
+    "experiment.json": "f13cd95ca9ed20cf8fa86d463a42ac3ca8c435deb2cf689615c13866fbf07216",
+    "fetch.py": "b4da386d0cfe86a37072bb6a953ba4a96a407c7eef46b1f997a7552c79e7bfd3",
+    "net.py": "9a7129551f7aa4de04b00853a466b0a51235ee4c2abe198a671422772d0e88e1",
+    "ranking.py": "f13d3c539aa4a999d03be3f13d5e157196dc7e9b1e8154091ad6222a754a1408",
+    "requirements-windows-cu128.txt": "35b4b6603fb4b5acfb145976f2a793a02fe57e997851f9ff5f8c73444358038d",
+    "runfiles.py": "c99b4c3e3b6e4b2afd10d0f14fae9263bfb9c043c981f49ac9f8b66fb798f56b",
+    "selection.py": "75de76e9acf4d36737d22f46302607d042559ec54616c47591e5ff0b0cba7336",
+    "train.py": "7d98768e43e6fc196287855e718a07e6de0b0814f835b3ba6631b86ff6d016e4"
+  },
+  "split": "f1b076fa411d124d927d08ac8bd30359f5f4d33c759cd75d7f9f99ec49ddb1fe"
+}

@@ -1,0 +1,345 @@
+{
+  "counts": {
+    "hard": {
+      "alternative": 4,
+      "none": 13,
+      "uncertain": 3
+    },
+    "uniform": {
+      "alternative": 3,
+      "none": 15,
+      "uncertain": 2
+    },
+    "unique": {
+      "alternative": 5,
+      "none": 27,
+      "uncertain": 4
+    }
+  },
+  "details": [
+    {
+      "hard": true,
+      "id": "5ae753a85542991bbc9761ed",
+      "index": 5,
+      "judgment": "alternative",
+      "reason": "Places the named racecourse in Adelaide while describing a different race.",
+      "tag": "01A",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5ae753a85542991bbc9761ed",
+      "index": 4,
+      "judgment": "alternative",
+      "reason": "Independently gives the correct city for the racecourse in the question.",
+      "tag": "01B",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a7f9bef5542995d8a8ddebf",
+      "index": 3,
+      "judgment": "none",
+      "reason": "Describes a Pennsylvania club without linking Kane to it or describing his club.",
+      "tag": "02A",
+      "uniform": false
+    },
+    {
+      "hard": true,
+      "id": "5a7f9bef5542995d8a8ddebf",
+      "index": 4,
+      "judgment": "none",
+      "reason": "Describes a different outlaw club and gives no connection to Kane.",
+      "tag": "02B",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a7f9bef5542995d8a8ddebf",
+      "index": 0,
+      "judgment": "none",
+      "reason": "Discusses a California club and a rally without the informant or his club.",
+      "tag": "02C",
+      "uniform": true
+    },
+    {
+      "hard": false,
+      "id": "5a7f9bef5542995d8a8ddebf",
+      "index": 6,
+      "judgment": "none",
+      "reason": "The club category matches but belongs to a different organization.",
+      "tag": "02D",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5ab2a132554299194fa9348a",
+      "index": 9,
+      "judgment": "none",
+      "reason": "Elder refers to a sumo role and the subject is a wrestler.",
+      "tag": "03A",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5ab2a132554299194fa9348a",
+      "index": 8,
+      "judgment": "none",
+      "reason": "Elder describes a family relationship in a film entry.",
+      "tag": "03B",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5ab2a132554299194fa9348a",
+      "index": 7,
+      "judgment": "none",
+      "reason": "The elder son is a different fictional character from another setting.",
+      "tag": "03C",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5ab2a132554299194fa9348a",
+      "index": 1,
+      "judgment": "none",
+      "reason": "The character introductions concern a different television series.",
+      "tag": "03D",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5ae081725542993d6555eb82",
+      "index": 8,
+      "judgment": "none",
+      "reason": "Connects the character to the novel and series but supplies neither the actor nor the award.",
+      "tag": "04A",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5ae081725542993d6555eb82",
+      "index": 3,
+      "judgment": "none",
+      "reason": "Identifies a family connection to the character without the casting detail.",
+      "tag": "04B",
+      "uniform": true
+    },
+    {
+      "hard": false,
+      "id": "5ae081725542993d6555eb82",
+      "index": 6,
+      "judgment": "alternative",
+      "reason": "The season four entry directly identifies the actor playing Givens just as the annotated season six entry does.",
+      "tag": "04C",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5ae081725542993d6555eb82",
+      "index": 1,
+      "judgment": "none",
+      "reason": "The matching year refers to the novel and gives no casting or award evidence.",
+      "tag": "04D",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a83678e5542996488c2e439",
+      "index": 3,
+      "judgment": "none",
+      "reason": "The matching name identifies a legal scholar unrelated to the television role.",
+      "tag": "05A",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a83678e5542996488c2e439",
+      "index": 6,
+      "judgment": "alternative",
+      "reason": "Directly identifies the actor playing Sergeant Hathaway in the named series.",
+      "tag": "05B",
+      "uniform": false
+    },
+    {
+      "hard": true,
+      "id": "5a83678e5542996488c2e439",
+      "index": 2,
+      "judgment": "none",
+      "reason": "The shared surname belongs to another actor with no connection to the role.",
+      "tag": "05C",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a83678e5542996488c2e439",
+      "index": 8,
+      "judgment": "none",
+      "reason": "The actor entry supplies neither the role nor the relevant birth year.",
+      "tag": "05D",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a81b3cb55429926c1cdad64",
+      "index": 1,
+      "judgment": "none",
+      "reason": "The label concerns records instead of clothing and no film cast is named.",
+      "tag": "06A",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a81b3cb55429926c1cdad64",
+      "index": 3,
+      "judgment": "none",
+      "reason": "The designer runs a different fashion label.",
+      "tag": "06B",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a81b3cb55429926c1cdad64",
+      "index": 4,
+      "judgment": "alternative",
+      "reason": "Names Sadie Frost as a person who ran the named fashion label.",
+      "tag": "06C",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a81b3cb55429926c1cdad64",
+      "index": 9,
+      "judgment": "none",
+      "reason": "The year and genre match a different film with a different cast.",
+      "tag": "06D",
+      "uniform": true
+    },
+    {
+      "hard": false,
+      "id": "5ae00bef55429906c02daaaf",
+      "index": 3,
+      "judgment": "none",
+      "reason": "The biographical entry describes other literary prizes and authors.",
+      "tag": "07A",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5ae00bef55429906c02daaaf",
+      "index": 0,
+      "judgment": "none",
+      "reason": "The book award reference concerns a different finalist.",
+      "tag": "07B",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5ae00bef55429906c02daaaf",
+      "index": 6,
+      "judgment": "uncertain",
+      "reason": "Identifies a 1936 Mitchell title but leaves its award unconfirmed in this oddly phrased question.",
+      "tag": "07C",
+      "uniform": false
+    },
+    {
+      "hard": true,
+      "id": "5a7aa9e75542992d025e66e7",
+      "index": 6,
+      "judgment": "none",
+      "reason": "The musical album and artist differ from the requested pair.",
+      "tag": "08A",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a7aa9e75542992d025e66e7",
+      "index": 5,
+      "judgment": "none",
+      "reason": "The cover artist worked on a comic unrelated to the album.",
+      "tag": "08B",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a7aa9e75542992d025e66e7",
+      "index": 7,
+      "judgment": "none",
+      "reason": "This record cover artist is associated with a different album.",
+      "tag": "08C",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a7aa9e75542992d025e66e7",
+      "index": 0,
+      "judgment": "none",
+      "reason": "The term cover denotes performing a song rather than illustrating a sleeve.",
+      "tag": "08D",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a8c36db5542995e66a47559",
+      "index": 5,
+      "judgment": "uncertain",
+      "reason": "A named species suggests plant taxonomy but the passage does not explicitly classify the whole genus.",
+      "tag": "09A",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a8c36db5542995e66a47559",
+      "index": 9,
+      "judgment": "uncertain",
+      "reason": "A member species supports a plant reading but classification of the genus is implicit.",
+      "tag": "09B",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a8c36db5542995e66a47559",
+      "index": 4,
+      "judgment": "uncertain",
+      "reason": "A second member species gives evidence about plants without directly naming the genus as a category.",
+      "tag": "09C",
+      "uniform": true
+    },
+    {
+      "hard": false,
+      "id": "5a89102a554299669944a494",
+      "index": 0,
+      "judgment": "none",
+      "reason": "The commander and time period do not match the capture in the question.",
+      "tag": "10A",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a89102a554299669944a494",
+      "index": 3,
+      "judgment": "none",
+      "reason": "This father and child were commanders in a different setting.",
+      "tag": "10B",
+      "uniform": false
+    },
+    {
+      "hard": false,
+      "id": "5a89102a554299669944a494",
+      "index": 1,
+      "judgment": "none",
+      "reason": "The passage describes a military office in another era.",
+      "tag": "10C",
+      "uniform": true
+    },
+    {
+      "hard": true,
+      "id": "5a89102a554299669944a494",
+      "index": 2,
+      "judgment": "none",
+      "reason": "The administrative title in occupied Serbia has no connection to Bantius.",
+      "tag": "10D",
+      "uniform": false
+    }
+  ]
+}

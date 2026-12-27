@@ -1,0 +1,22 @@
+{
+  "files": {
+    "controls.json": "7639860a131dfd69a47b5dd1037a3f8312937a9ed12f62454d343956aa4e2d6b",
+    "dev-ranks.csv": "a52347abeb53bf5eb82c45c550fe6bf1054ad55a3580aa0b0f351282a18c3a39",
+    "development-ratings.csv": "e1b159ba2b99c3c132b1149e6185546ce19ecba53b3ee9b2e430fad7c053be08",
+    "development-review.json": "776fbe9d2fe112d3687ba12cd7d1381428a4a76cd170f9191490e11df2c93f10",
+    "fresh-ranks.csv": "00797822ca3e86b9174c21dba39b0af612d8a2f7b467ff99ea4e00a265bc9348",
+    "manifest.json": "f1b076fa411d124d927d08ac8bd30359f5f4d33c759cd75d7f9f99ec49ddb1fe",
+    "mining.json": "f473477172b1620e9be0efbc0995ea0b308f300ba4d2e58515a5603234b72356",
+    "ratings.csv": "3aed7151cc24f5ca754ede335ec6ed0d00c907f26ae0682f2058eba584411227",
+    "review.json": "931ea430ef26e9cd4bf6a738e58b0861d0a0d9191087482174a413d2eb4353d2",
+    "rotations.csv": "1b1878f66c8c457ec916e3659729b394fa9bec6bd8a11263953e63ed0ca5c31f",
+    "sealed.json": "68fe9b9c365bb4efc9131f1c524aa7fb78ec076436a16ba7f54d4065ec29595d",
+    "selections.csv": "7213244d06481bb4fb28532be6ac61b809f86caf2907336d0fde935b03ced9b6",
+    "smoke.json": "0d2b8f958da127a03e3313ff63e03ac8799dafcfdd4d0b732f6679aff747bef1",
+    "summary.json": "b069f7b8a041dc4fe3da17d4ae421afa324bd8bd4b90eafbd800c463bb616d69",
+    "timings.csv": "1a8c821528f8d06adde62f55c7c1ed25b3e9674f940f46f2d64075f72807b636",
+    "training-inputs.json": "2dc987953d874debcc7b27522f4cede0101687879945fc1855675ea85f06ac8b",
+    "training.json": "9d042885d627ddbf788182885e34475dcdbeba9cb396092e71816219c8788f5b"
+  },
+  "local_scores": "05c09ae28cf8308fabe8797dba373c3ac2e1f24baeb3613e0773e879beecf97c"
+}

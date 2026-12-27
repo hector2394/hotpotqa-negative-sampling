@@ -1,0 +1,17 @@
+tag,judgment,reason
+D01,covered,The retained movie entry names the co-star and release year together. Her separate biography adds no required fact.
+D02,missing,The bout report identifies the Irish winner but the returned passages omit his date of birth.
+D03,missing,The musician entry lists their bands without identifying this one as ethereal. The genre entry alone cannot make that link.
+D04,covered,The tomb entry explicitly supplies the estate and its city and state.
+D05,missing,The film cast names the dancer without identifying her style.
+D06,missing,The biography identifies the film but the director appears only in the omitted film entry.
+D07,missing,Several drummers have biographical details. None of the returned entries ties a drummer to the named track.
+D08,missing,The composer fits the country and era but the list does not connect him to the film.
+D09,uncertain,The list ties the discovery to Lowell Observatory but the question's wording about its founder is ambiguous and that relationship is unresolved.
+D10,covered,The canyon entry directly places it off Cabo San Lucas. The city entry adds geographic detail without changing that relationship.
+D11,missing,The actor entry gives a title but none of the candidates describes the plantation setting and the lesson from the stories.
+D12,missing,Multiple films fit the year and genre and none of the passages connects the nickname to the actor.
+D13,missing,The producer's filmography contains multiple years but no passage links the three named actors to the right film.
+D14,missing,The fruit entry establishes the family but the list omits the association with the town.
+D15,missing,The list supplies neither the actress and role relationship nor the requested distributor.
+D16,uncertain,The suite entry names its composer but the list does not confirm his nationality and work as an arranger.

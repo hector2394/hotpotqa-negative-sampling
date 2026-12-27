@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "bad_candidate_set": 179,
+    "bad_sentence": 2,
+    "blank": 2,
+    "overlap_or_duplicate": 12690,
+    "selected": 4096
+  },
+  "distinct_keys": 242176,
+  "fresh_examined": 16969,
+  "fresh_seed": 27122026,
+  "n": 4096,
+  "permutation_seed": 26012,
+  "pilot_hashes": {
+    "audit": "f429329d6d65e922d5f7cd6544b1b02b0f4c22f2ea5320ec1a4ec138f4951114",
+    "dev": "e56d736228b04574960bbc94684aaf7cd59594266f4b7e0ef3717e8fe4a5ba10",
+    "train": "3dc373621238e7cea9d29015dfd1edc721c1142212f614a661b64d35f3436d05"
+  },
+  "pilot_rows_examined": 13527,
+  "pilot_sizes": {
+    "audit": 2048,
+    "dev": 768,
+    "train": 4096
+  },
+  "revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "sha256": "d3b1e71bed630e97b2ec62c5020c3807e78e909b911a580f9c7d62d7b920f699",
+  "types": {
+    "bridge": 3535,
+    "comparison": 561
+  }
+}

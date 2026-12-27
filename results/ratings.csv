@@ -1,0 +1,37 @@
+tag,judgment,reason
+01A,alternative,Places the named racecourse in Adelaide while describing a different race.
+01B,alternative,Independently gives the correct city for the racecourse in the question.
+02A,none,Describes a Pennsylvania club without linking Kane to it or describing his club.
+02B,none,Describes a different outlaw club and gives no connection to Kane.
+02C,none,Discusses a California club and a rally without the informant or his club.
+02D,none,The club category matches but belongs to a different organization.
+03A,none,Elder refers to a sumo role and the subject is a wrestler.
+03B,none,Elder describes a family relationship in a film entry.
+03C,none,The elder son is a different fictional character from another setting.
+03D,none,The character introductions concern a different television series.
+04A,none,Connects the character to the novel and series but supplies neither the actor nor the award.
+04B,none,Identifies a family connection to the character without the casting detail.
+04C,alternative,The season four entry directly identifies the actor playing Givens just as the annotated season six entry does.
+04D,none,The matching year refers to the novel and gives no casting or award evidence.
+05A,none,The matching name identifies a legal scholar unrelated to the television role.
+05B,alternative,Directly identifies the actor playing Sergeant Hathaway in the named series.
+05C,none,The shared surname belongs to another actor with no connection to the role.
+05D,none,The actor entry supplies neither the role nor the relevant birth year.
+06A,none,The label concerns records instead of clothing and no film cast is named.
+06B,none,The designer runs a different fashion label.
+06C,alternative,Names Sadie Frost as a person who ran the named fashion label.
+06D,none,The year and genre match a different film with a different cast.
+07A,none,The biographical entry describes other literary prizes and authors.
+07B,none,The book award reference concerns a different finalist.
+07C,uncertain,Identifies a 1936 Mitchell title but leaves its award unconfirmed in this oddly phrased question.
+08A,none,The musical album and artist differ from the requested pair.
+08B,none,The cover artist worked on a comic unrelated to the album.
+08C,none,This record cover artist is associated with a different album.
+08D,none,The term cover denotes performing a song rather than illustrating a sleeve.
+09A,uncertain,A named species suggests plant taxonomy but the passage does not explicitly classify the whole genus.
+09B,uncertain,A member species supports a plant reading but classification of the genus is implicit.
+09C,uncertain,A second member species gives evidence about plants without directly naming the genus as a category.
+10A,none,The commander and time period do not match the capture in the question.
+10B,none,This father and child were commanders in a different setting.
+10C,none,The passage describes a military office in another era.
+10D,none,The administrative title in occupied Serbia has no connection to Bantius.
